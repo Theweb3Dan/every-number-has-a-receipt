@@ -1,0 +1,7 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[functions.api]
+  node_bundler = "esbuild"
+  included_files = ["data/latest-brief.json"]

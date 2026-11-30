@@ -1,0 +1,47 @@
+Every Number Has a Receipt — Market Brief
+============================================================
+
+Your receipted market brief for Thursday, 26 November 2026 — every figure below was bought through Telegraph (testnet) and carries its receipt.
+BTC: $60,773.14 [receipt 1]
+ETH: $1,702.33 [receipt 2]
+SOL: $71.4 [receipt 3]
+XRP: $0.951170 [receipt 4]
+DOGE: $0.056910 [receipt 5]
+Bitcoin market context: market cap $1.22T, 24h volume $850.0M [receipt F]
+USDC yield on Aave v3 (Ethereum): supply APY 3.00% [receipt Y]
+US unemployment rate (World Bank): 4.2% [receipt M]
+Coinbase regulatory filings, last 12 months: 141 filings found [receipt R]
+What happened overnight (BTC): Cryptocurrency is a type of digital asset that uses distributed ledger, or blockchain, technology to enable a secure transaction. [receipt S]
+⚠️ UNVERIFIED — "BTC is the highest-priced asset in this basket, at $60,773.14." (checker verdict: Unverified)
+⚠️ UNVERIFIED — "BTC trades at about 1,067,882 times the price of DOGE." (checker verdict: Mostly False)
+⚠️ UNVERIFIED — "The basket's cheapest asset is DOGE at $0.056910." (checker verdict: Unverified)
+Not financial advice — just bought-and-receipted data.
+
+This brief cost $0.13 in test USDC across 13 paid requests · 13 receipts · Ethereum Sepolia testnet · reproducible.
+
+RECEIPT PANEL
+------------------------------------------------------------
+receipt 1 | CRYPTO_PRICE_USD | BTC | $60,773.14 | miner 2868 | cost 10000 uUSDC | latency 6539ms | receipt 0x14ae163969933d76d83736cb291d857a5fcad2c9252decfe582b07d56799fef3
+receipt 2 | CRYPTO_PRICE_USD | ETH | $1,702.33 | miner 2868 | cost 10000 uUSDC | latency 7231ms | receipt 0xdb783f7315771c453589420d485fe1c7e3f10867c26d384520c8109397ac725c
+receipt 3 | CRYPTO_PRICE_USD | SOL | $71.4 | miner 2868 | cost 10000 uUSDC | latency 6382ms | receipt 0xb516f0d46f5df889bc33d0d7006aecc7da0655e3ddec2d2043f56a023dcf68f1
+receipt 4 | CRYPTO_PRICE_USD | XRP | $0.951170 | miner 2868 | cost 10000 uUSDC | latency 3510ms | receipt 0x40b7e980ce1ecc3996ae2bd9605e1376f1dd8054b1b1941a494c9e68b2aceb9a
+receipt 5 | CRYPTO_PRICE_USD | DOGE | $0.056910 | miner 2868 | cost 10000 uUSDC | latency 3561ms | receipt 0x00a618b824b05d9974bc5ddfef72162ba5269d92a88caf7e8ba1e33b0479dcb6
+receipt F | FINANCIAL_DATA_GENERAL | Bitcoin market context | market cap $1.22T, 24h volume $850.0M | miner 6126 | cost 10000 uUSDC | latency 23511ms | receipt 0xc32d7b07dd6365aff28e186c71467e2b9f103d0b87f3563cf2b40f2c552d5afe
+receipt Y | CRYPTO_YIELD_RATE_GENERAL | USDC yield on Aave v3 (Ethereum) | supply APY 3.00% | miner 6161 | cost 10000 uUSDC | latency 3193ms | receipt 0x1915df33d2d967a930acfe6b1e869a0a9269cfb5e5fe290a5fea9ed24af753ca
+receipt M | MACRO_ECONOMIC_INDICATOR_GENERAL | US unemployment rate (World Bank) | 4.2% | miner 4991 | cost 10000 uUSDC | latency 3392ms | receipt 0x1b75f794766b134b38b76d2621a91cc42492600d1e1cc572809cc65a3a8b4e88
+receipt R | REGULATORY_FILING_MONITOR_GENERAL | Coinbase regulatory filings, last 12 months | 141 filings found | miner 6196 | cost 10000 uUSDC | latency 55437ms | receipt 0xb7a67852d7e36769d7e931fbc784fed6645a9931f380c9e06fc2710a77096a6e
+receipt S | WEB_SEARCH_GENERAL | What happened overnight (BTC) | Cryptocurrency is a type of digital asset that uses distributed ledger, or blockchain, technology to enable a secure transaction. | miner 6121 | cost 10000 uUSDC | latency 7721ms | receipt 0x2064a725609d80a2e8818307d3274224a66c8436f44ccc9653ed138737d84005
+
+FACT-CHECK PASS
+------------------------------------------------------------
+"BTC is the highest-priced asset in this basket, at $60,773.14." -> verdict: Unverified | flagged: true | cost: 10000 uUSDC | receipt: 0x0b848e2138c281ea20c5de33c2c01481e6c7c474c6379289c782a32c12cb5fd7
+"BTC trades at about 1,067,882 times the price of DOGE." -> verdict: Mostly False | flagged: true | cost: 10000 uUSDC | receipt: 0xc821eedb875d6ef4c5757de76b4cf659754ddccef79f88d1f619035af26ee14f
+"The basket's cheapest asset is DOGE at $0.056910." -> verdict: Unverified | flagged: true | cost: 10000 uUSDC | receipt: 0x662bf0950d9dc29e4aa384f80ee0b6fef5f133bb2112bdd3a3d486bdce7d5e11
+
+X THREAD
+------------------------------------------------------------
+1/3 Your receipted market brief for Thursday, 26 November 2026 — every figure below was bought through Telegraph (testnet) and carries its receipt. BTC: $60,773.14 [receipt 1] ETH: $1,702.33 [receipt 2] SOL: $71.4 [receipt 3] XRP: $0.951170 [receipt 4]
+
+2/3 DOGE: $0.056910 [receipt 5]
+
+3/3 Built for Telegraph Hackathon Season II, Mission 13. Every number has a receipt. #TelegraphH2

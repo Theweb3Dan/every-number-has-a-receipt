@@ -1,0 +1,47 @@
+{
+  "verdict": "NO VERDICT",
+  "mode": "live",
+  "title": "No Verdict — Insufficient Ranked Supply",
+  "lines": [
+    "NO VERDICT — insufficient ranked supply.",
+    "No price provider returned a usable answer for this basket, so this brief asserts nothing.",
+    "Failed asks are never billed on Telegraph: $0.00 was charged for the failed requests."
+  ],
+  "figures": [
+    {
+      "key": "price-ZZZNOPE",
+      "label": "ZZZNOPE",
+      "intent": "CRYPTO_PRICE_USD",
+      "ref": "receipt 1",
+      "ok": false,
+      "error": "answer had no usable fields",
+      "latencyMs": 22419,
+      "raw": {
+        "miner_id": "openai",
+        "miner_name": "openai",
+        "endpoint": "/chat",
+        "result": "I cannot provide the current price for ZZZNOPE as it is not a recognized cryptocurrency symbol.",
+        "result_shape": "raw",
+        "shape_error": "no_fields_found",
+        "format_version": 1,
+        "cost_usd": 0,
+        "duration_ms": 615,
+        "timestamp": "2026-11-26T21:28:11.521981498Z",
+        "reasoning": "last resort, no miner could answer: all miners failed — primary: upstream call failed: status 502: {\"ok\": false, \"error\": \"HTTP Error 404: Not Found\"}; last fallback: the answer could not be read in the intent's format (no_fields_found)",
+        "intent": "CRYPTO_PRICE_USD",
+        "intent_version": 1,
+        "signal_hash": "0x8defedae9b2b6259567e2f61d593be9f065e64d317b609a326469c31fb045cc5",
+        "warnings": [
+          "no miner could answer this, so it was answered by a general model"
+        ],
+        "delivery": "last_resort"
+      }
+    }
+  ],
+  "claims": [],
+  "totalCostUusdc": 0,
+  "receiptCount": 0,
+  "askCount": 1,
+  "costLine": "This brief cost $0.00 in test USDC across 1 attempted requests · 0 receipts · Ethereum Sepolia testnet · reproducible.",
+  "thread": []
+}

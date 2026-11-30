@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every Number Has a Receipt — Telegraph Mission 13</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+  <h1>Every Number Has a Receipt</h1>
+  <p class="sub">A market research brief where every figure is <strong>bought</strong> through Telegraph from a ranked provider — and ships with its receipt. The brief then fact-checks its own claims and flags the ones it cannot verify.</p>
+  <p class="badge">Ethereum Sepolia <strong>TESTNET</strong> · Telegraph Hackathon Season II · Mission 13 — Asset Management</p>
+  <p id="mode" class="mode">checking mode…</p>
+</header>
+<main>
+  <section class="controls">
+    <label>Basket (up to 5 symbols)
+      <input id="symbols" value="BTC,ETH,SOL,XRP,DOGE">
+    </label>
+    <button id="go">Generate receipted brief</button>
+  </section>
+  <section id="out" hidden>
+    <h2 id="title"></h2>
+    <div id="demoNote" class="demo" hidden></div>
+    <ol id="lines" class="lines"></ol>
+    <p id="cost" class="cost"></p>
+    <h3>Receipt panel — every figure, its purchase</h3>
+    <table id="receipts"><thead><tr><th>Figure</th><th>Intent</th><th>Provider (Miner)</th><th>Cost</th><th>Receipt hash</th><th>Verify</th></tr></thead><tbody></tbody></table>
+    <h3>Auto-drafted X thread</h3>
+    <div id="thread"></div>
+  </section>
+</main>
+<footer><p>Not financial advice. Testnet figures are testnet figures — labelled as such everywhere. Failed asks are never billed; a brief with no usable supply prints NO VERDICT and asserts nothing.</p></footer>
+<script src="/app.js"></script>
+</body>
+</html>
