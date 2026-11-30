@@ -1,0 +1,391 @@
+{
+  "verdict": "OK",
+  "mode": "live",
+  "title": "Every Number Has a Receipt — Market Brief",
+  "lines": [
+    "Your receipted market brief for Sunday, 29 November 2026 — every figure below was bought through Telegraph (testnet) and carries its receipt.",
+    "BTC: $59,461.2 [receipt 1]",
+    "ETH: $1,649.63 [receipt 2]",
+    "SOL: $70.76 [receipt 3]",
+    "XRP: $0.933800 [receipt 4]",
+    "DOGE: $0.056510 [receipt 5]",
+    "Bitcoin market context: market cap $2.07T, 24h volume $38.74B [receipt F]",
+    "USDC yield on Aave v3 (Ethereum): supply APY 0.03% [receipt Y]",
+    "US unemployment rate (World Bank): 4.2% [receipt M]",
+    "Coinbase regulatory filings, last 12 months: 48 filings found [receipt R]",
+    "What happened overnight (BTC): These are Wikipedia background sources, not verified latest news. [receipt S]",
+    "⚠️ UNVERIFIED — \"BTC is the highest-priced asset in this basket, at $59,461.2.\" (checker verdict: Unverified)",
+    "⚠️ UNVERIFIED — \"BTC trades at about 1,052,224 times the price of DOGE.\" (checker verdict: Unverified)",
+    "⚠️ UNVERIFIED — \"The basket's cheapest asset is DOGE at $0.056510.\" (checker verdict: Unverified)",
+    "Not financial advice — just bought-and-receipted data."
+  ],
+  "figures": [
+    {
+      "key": "price-BTC",
+      "label": "BTC",
+      "intent": "CRYPTO_PRICE_USD",
+      "ref": "receipt 1",
+      "ok": true,
+      "fields": {
+        "price": 59461.2
+      },
+      "valueText": "$59,461.2",
+      "numeric": 59461.2,
+      "miner": "2957",
+      "minerName": null,
+      "costUusdc": 10000,
+      "receiptHash": "0x0d2443a579f294f2937e06910ca795893d8775d33fdd9ca2f166d0f411ae839b",
+      "epochId": 78,
+      "latencyMs": 9382,
+      "payments": [
+        {
+          "receipt_hash": "0x0d2443a579f294f2937e06910ca795893d8775d33fdd9ca2f166d0f411ae839b",
+          "rail": "escrow",
+          "payer": "0x89e1f7fb5e5132287b46afe2f75080ce01142430",
+          "miner": "2957",
+          "intent": "CRYPTO_PRICE_USD",
+          "amount_uusdc": "10000",
+          "epoch_id": 78,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795935377
+        }
+      ]
+    },
+    {
+      "key": "price-ETH",
+      "label": "ETH",
+      "intent": "CRYPTO_PRICE_USD",
+      "ref": "receipt 2",
+      "ok": true,
+      "fields": {
+        "price": 1649.63
+      },
+      "valueText": "$1,649.63",
+      "numeric": 1649.63,
+      "miner": "2957",
+      "minerName": null,
+      "costUusdc": 10000,
+      "receiptHash": "0x286294720c9120924c90cdb9d26f5c36341edcab266a7b5fcf814d4b1448247f",
+      "epochId": 78,
+      "latencyMs": 8216,
+      "payments": [
+        {
+          "receipt_hash": "0x286294720c9120924c90cdb9d26f5c36341edcab266a7b5fcf814d4b1448247f",
+          "rail": "escrow",
+          "payer": "0x89e1f7fb5e5132287b46afe2f75080ce01142430",
+          "miner": "2957",
+          "intent": "CRYPTO_PRICE_USD",
+          "amount_uusdc": "10000",
+          "epoch_id": 78,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795935378
+        }
+      ]
+    },
+    {
+      "key": "price-SOL",
+      "label": "SOL",
+      "intent": "CRYPTO_PRICE_USD",
+      "ref": "receipt 3",
+      "ok": true,
+      "fields": {
+        "price": 70.76
+      },
+      "valueText": "$70.76",
+      "numeric": 70.76,
+      "miner": "2957",
+      "minerName": null,
+      "costUusdc": 10000,
+      "receiptHash": "0x7048cb82eb8dd4b8e8090ae403997d240538f7b4ab0f25f6652cb3ce6fe0899e",
+      "epochId": 78,
+      "latencyMs": 8008,
+      "payments": [
+        {
+          "receipt_hash": "0x7048cb82eb8dd4b8e8090ae403997d240538f7b4ab0f25f6652cb3ce6fe0899e",
+          "rail": "escrow",
+          "payer": "0x89e1f7fb5e5132287b46afe2f75080ce01142430",
+          "miner": "2957",
+          "intent": "CRYPTO_PRICE_USD",
+          "amount_uusdc": "10000",
+          "epoch_id": 78,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795935376
+        }
+      ]
+    },
+    {
+      "key": "price-XRP",
+      "label": "XRP",
+      "intent": "CRYPTO_PRICE_USD",
+      "ref": "receipt 4",
+      "ok": true,
+      "fields": {
+        "price": 0.9338
+      },
+      "valueText": "$0.933800",
+      "numeric": 0.9338,
+      "miner": "2957",
+      "minerName": null,
+      "costUusdc": 10000,
+      "receiptHash": "0xa67ea14b56c7427a43f8015fb83b5c61d32ab0de297d8382a0cd1a67ccc47550",
+      "epochId": 78,
+      "latencyMs": 4308,
+      "payments": [
+        {
+          "receipt_hash": "0xa67ea14b56c7427a43f8015fb83b5c61d32ab0de297d8382a0cd1a67ccc47550",
+          "rail": "escrow",
+          "payer": "0x89e1f7fb5e5132287b46afe2f75080ce01142430",
+          "miner": "2957",
+          "intent": "CRYPTO_PRICE_USD",
+          "amount_uusdc": "10000",
+          "epoch_id": 78,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795935383
+        }
+      ]
+    },
+    {
+      "key": "price-DOGE",
+      "label": "DOGE",
+      "intent": "CRYPTO_PRICE_USD",
+      "ref": "receipt 5",
+      "ok": true,
+      "fields": {
+        "price": 0.05651
+      },
+      "valueText": "$0.056510",
+      "numeric": 0.05651,
+      "miner": "2957",
+      "minerName": null,
+      "costUusdc": 10000,
+      "receiptHash": "0xf424b72bda410398ef75f5f5792521e6e28e7024593cb3f2e837405b3914715b",
+      "epochId": 78,
+      "latencyMs": 5195,
+      "payments": [
+        {
+          "receipt_hash": "0xf424b72bda410398ef75f5f5792521e6e28e7024593cb3f2e837405b3914715b",
+          "rail": "escrow",
+          "payer": "0x89e1f7fb5e5132287b46afe2f75080ce01142430",
+          "miner": "2957",
+          "intent": "CRYPTO_PRICE_USD",
+          "amount_uusdc": "10000",
+          "epoch_id": 78,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795935384
+        }
+      ]
+    },
+    {
+      "key": "fin-btc",
+      "label": "Bitcoin market context",
+      "intent": "FINANCIAL_DATA_GENERAL",
+      "ref": "receipt F",
+      "ok": true,
+      "fields": {
+        "marketCap": 2067612915654.9092,
+        "volume": 38740044914.83453,
+        "metrics": "21190"
+      },
+      "valueText": "market cap $2.07T, 24h volume $38.74B",
+      "miner": "3332",
+      "minerName": null,
+      "costUusdc": 10000,
+      "receiptHash": "0x3dc381892500f84018a430a3dd6a11a50527499b92a419ce85ef2b3d745c45ed",
+      "epochId": 78,
+      "latencyMs": 56492,
+      "payments": [
+        {
+          "receipt_hash": "0x3dc381892500f84018a430a3dd6a11a50527499b92a419ce85ef2b3d745c45ed",
+          "rail": "escrow",
+          "payer": "0x89e1f7fb5e5132287b46afe2f75080ce01142430",
+          "miner": "3332",
+          "intent": "FINANCIAL_DATA_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 78,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795935440
+        }
+      ]
+    },
+    {
+      "key": "yield-usdc",
+      "label": "USDC yield on Aave v3 (Ethereum)",
+      "intent": "CRYPTO_YIELD_RATE_GENERAL",
+      "ref": "receipt Y",
+      "ok": true,
+      "fields": {
+        "apyBps": 2.99
+      },
+      "valueText": "supply APY 0.03%",
+      "miner": "6121",
+      "minerName": null,
+      "costUusdc": 10000,
+      "receiptHash": "0xdc0cbd3ee0eb394f782dc1cae2e9e2d3193bb74622bac3fce492ae1dad12238c",
+      "epochId": 78,
+      "latencyMs": 27453,
+      "payments": [
+        {
+          "receipt_hash": "0xdc0cbd3ee0eb394f782dc1cae2e9e2d3193bb74622bac3fce492ae1dad12238c",
+          "rail": "escrow",
+          "payer": "0x89e1f7fb5e5132287b46afe2f75080ce01142430",
+          "miner": "6121",
+          "intent": "CRYPTO_YIELD_RATE_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 78,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795935411
+        }
+      ]
+    },
+    {
+      "key": "macro-us",
+      "label": "US unemployment rate (World Bank)",
+      "intent": "MACRO_ECONOMIC_INDICATOR_GENERAL",
+      "ref": "receipt M",
+      "ok": true,
+      "fields": {
+        "rate": 4.198
+      },
+      "valueText": "4.2%",
+      "miner": "6215",
+      "minerName": null,
+      "costUusdc": 10000,
+      "receiptHash": "0xe70e4f6e2067cd1fef951b0551cee99cca323efcaf5fea86fbaadbec14792e53",
+      "epochId": 78,
+      "latencyMs": 7642,
+      "payments": [
+        {
+          "receipt_hash": "0xe70e4f6e2067cd1fef951b0551cee99cca323efcaf5fea86fbaadbec14792e53",
+          "rail": "escrow",
+          "payer": "0x89e1f7fb5e5132287b46afe2f75080ce01142430",
+          "miner": "6215",
+          "intent": "MACRO_ECONOMIC_INDICATOR_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 78,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795935391
+        }
+      ]
+    },
+    {
+      "key": "filing-coinbase",
+      "label": "Coinbase regulatory filings, last 12 months",
+      "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+      "ref": "receipt R",
+      "ok": true,
+      "fields": {
+        "count": 48,
+        "filings": "unavailable"
+      },
+      "valueText": "48 filings found",
+      "miner": "6076",
+      "minerName": null,
+      "costUusdc": 10000,
+      "receiptHash": "0x391b421aaf2a8c8e32da5a814a0cb554580ea5fbe95dcb3e047220598bdc658f",
+      "epochId": 78,
+      "latencyMs": 31572,
+      "payments": [
+        {
+          "receipt_hash": "0x391b421aaf2a8c8e32da5a814a0cb554580ea5fbe95dcb3e047220598bdc658f",
+          "rail": "escrow",
+          "payer": "0x89e1f7fb5e5132287b46afe2f75080ce01142430",
+          "miner": "6076",
+          "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 78,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795935423
+        }
+      ]
+    },
+    {
+      "key": "search-news",
+      "label": "What happened overnight (BTC)",
+      "intent": "WEB_SEARCH_GENERAL",
+      "ref": "receipt S",
+      "ok": true,
+      "fields": {
+        "brief": "These are Wikipedia background sources, not verified latest news.",
+        "answer": "BTC crypto market news in the last 24 hours: price moves, ETF flows, and the top headlines",
+        "sources": [
+          {
+            "miner": "web-crossref",
+            "intent": "WEB_SEARCH_GENERAL"
+          },
+          {
+            "miner": "zk-sourceatlas",
+            "intent": "WEB_SEARCH_GENERAL"
+          }
+        ]
+      },
+      "valueText": "These are Wikipedia background sources, not verified latest news.",
+      "miner": "4287",
+      "minerName": null,
+      "costUusdc": 10000,
+      "receiptHash": "0xd63c0c71a010ee07da082b4a6e1aa18b6da84d2adaef6bf7af6451c4611a010b",
+      "epochId": 78,
+      "latencyMs": 47617,
+      "payments": [
+        {
+          "receipt_hash": "0xd63c0c71a010ee07da082b4a6e1aa18b6da84d2adaef6bf7af6451c4611a010b",
+          "rail": "escrow",
+          "payer": "0x89e1f7fb5e5132287b46afe2f75080ce01142430",
+          "miner": "4287",
+          "intent": "WEB_SEARCH_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 78,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795935459
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "BTC is the highest-priced asset in this basket, at $59,461.2.",
+      "verdict": "Unverified",
+      "reasoning": "Intent: intent given by the caller\nMiner: The user is asking to fact-check a specific claim. The FactWire Fact Check miner has a /fact-check endpoint that accepts a 'claim' parameter, which directly matches the provided canonical parameter and the FACT_CHECK_GENERAL intent.",
+      "flagged": true,
+      "flagReason": "checker verdict: Unverified",
+      "costUusdc": 10000,
+      "receiptHash": "0x202e8b11ec940f450eb7d4d7cfcd451bc4adc4393b3832677cc1967616b15ab1"
+    },
+    {
+      "text": "BTC trades at about 1,052,224 times the price of DOGE.",
+      "verdict": "Unverified",
+      "reasoning": "Intent: intent given by the caller\nMiner: The user is asking to fact-check a specific claim about the price ratio of BTC to DOGE. The FactWire Fact Check miner has a /fact-check endpoint that accepts a 'claim' parameter, which directly matches the user's request and the provided canonical parameter. The intent FACT_CHECK_GENERAL is served by this endpoint.",
+      "flagged": true,
+      "flagReason": "checker verdict: Unverified",
+      "costUusdc": 10000,
+      "receiptHash": "0xe897464cf99948f31d273a6e667d396d58aaafc48806d7191653b6138c2c1b51"
+    },
+    {
+      "text": "The basket's cheapest asset is DOGE at $0.056510.",
+      "verdict": "Unverified",
+      "reasoning": "Intent: intent given by the caller\nMiner: The user is asking to fact-check a specific claim. The FactWire Fact Check miner has a /fact-check endpoint that accepts a 'claim' parameter, which directly matches the user's intent and the provided parameter.",
+      "flagged": true,
+      "flagReason": "checker verdict: Unverified",
+      "costUusdc": 10000,
+      "receiptHash": "0xd37f150903baca2799a9976e6f5f2b71d30d7ba13447dcf9372c3ed0dde6aab1"
+    }
+  ],
+  "totalCostUusdc": 130000,
+  "receiptCount": 13,
+  "askCount": 13,
+  "costLine": "This brief cost $0.13 in test USDC across 13 paid requests · 13 receipts · Ethereum Sepolia testnet · reproducible.",
+  "thread": [
+    "1/3 Your receipted market brief for Sunday, 29 November 2026 — every figure below was bought through Telegraph (testnet) and carries its receipt. BTC: $59,461.2 [receipt 1] ETH: $1,649.63 [receipt 2] SOL: $70.76 [receipt 3] XRP: $0.933800 [receipt 4]",
+    "2/3 DOGE: $0.056510 [receipt 5]",
+    "3/3 Built for Telegraph Hackathon Season II, Mission 13. Every number has a receipt. #TelegraphH2"
+  ]
+}
